@@ -1,6 +1,8 @@
-![AI Coding Team Kit: you ask, the lead plans, the builder builds, the reviewer checks, and the team is told to wait for your yes before anything goes live](docs/images/banner.png)
+![AI Coding Team Kit. A rough piece of work moves along a track, gets better at each station, and stops at a barrier to wait for your yes. You talk to one lead. It is told to check the work and ask before going live.](docs/images/banner.jpg)
 
 # AI Coding Team Kit
+
+[![Plugin scan](https://github.com/nxbeeeel/ai-coding-team-kit/actions/workflows/hol-plugin-scanner.yml/badge.svg)](https://github.com/nxbeeeel/ai-coding-team-kit/actions/workflows/hol-plugin-scanner.yml)
 
 A small team of AI helpers for people who build apps with Claude Code but are not developers.
 
@@ -96,7 +98,7 @@ node ~/ai-coding-team-kit/scripts/setup.mjs --remove
 ```
 
 ## Questions and problems
-Open an issue on this page. Please leave out passwords, keys and private details.
+Open an issue on this page. Please leave out passwords, keys and private details. For a security problem, read [SECURITY.md](SECURITY.md) first.
 
 ## Licence
 [MIT](LICENSE). This project is unofficial. It is not made or endorsed by Anthropic or OpenAI.

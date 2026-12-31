@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+- New picture for the GitHub page.
+- How to report a security problem (`SECURITY.md`).
+- An automatic plugin scan by HOL on every change.
+
 ## 0.4.0
 First public version.
 - Lead, builder and reviewer for Claude Code. Four area leads (design, app, testing, launch) that start off.

@@ -1,0 +1,7 @@
+# Suggests an update once a month when the score check has a newer version.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
