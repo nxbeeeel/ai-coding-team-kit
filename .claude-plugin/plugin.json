@@ -1,0 +1,8 @@
+{
+  "name": "ai-coding-team-kit",
+  "version": "0.4.0",
+  "description": "An agent team for Claude Code, with a lead, area leads, a reviewer and guardrails.",
+  "author": { "name": "AI Coding Team Kit contributors" },
+  "license": "MIT",
+  "keywords": ["claude-code", "ai-agents", "agent-team", "subagents", "guardrails", "hooks", "workflow"]
+}

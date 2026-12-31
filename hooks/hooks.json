@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {"hooks": [{"type": "command", "command": "command -v node >/dev/null 2>&1 && node \"${CLAUDE_PLUGIN_ROOT}/hooks/breaker.mjs\" || true", "timeout": 15, "onFailure": "continue"}]},
+      {"matcher": "SubagentHandback", "hooks": [{"type": "command", "command": "command -v node >/dev/null 2>&1 && node \"${CLAUDE_PLUGIN_ROOT}/hooks/proof-check.mjs\" || true", "timeout": 15, "onFailure": "continue"}]}
+    ],
+    "PostToolUse": [
+      {"hooks": [{"type": "command", "command": "command -v node >/dev/null 2>&1 && node \"${CLAUDE_PLUGIN_ROOT}/hooks/breaker.mjs\" || true", "timeout": 15, "onFailure": "continue"}]}
+    ],
+    "PostToolUseFailure": [
+      {"hooks": [{"type": "command", "command": "command -v node >/dev/null 2>&1 && node \"${CLAUDE_PLUGIN_ROOT}/hooks/breaker.mjs\" || true", "timeout": 15, "onFailure": "continue"}]}
+    ],
+    "UserPromptSubmit": [
+      {"hooks": [{"type": "command", "command": "command -v node >/dev/null 2>&1 && node \"${CLAUDE_PLUGIN_ROOT}/hooks/breaker.mjs\" || true", "timeout": 15, "onFailure": "continue"}]}
+    ],
+    "SubagentStop": [
+      {"hooks": [{"type": "command", "command": "command -v node >/dev/null 2>&1 && node \"${CLAUDE_PLUGIN_ROOT}/hooks/proof-check.mjs\" || true", "timeout": 15, "onFailure": "continue"}]}
+    ],
+    "PreCompact": [
+      {"hooks": [{"type": "command", "command": "command -v node >/dev/null 2>&1 && node \"${CLAUDE_PLUGIN_ROOT}/hooks/save-notes.mjs\" || true", "timeout": 15, "onFailure": "continue"}]}
+    ],
+    "SessionStart": [
+      {"matcher": "startup|resume", "hooks": [{"type": "command", "command": "if command -v node >/dev/null 2>&1; then node \"${CLAUDE_PLUGIN_ROOT}/hooks/status.mjs\" || true; else echo '{\"systemMessage\": \"AI Coding Team Kit: Node.js was not found, so its safety checks are OFF. Install it from https://nodejs.org, then start Claude Code again.\"}'; fi", "timeout": 15, "onFailure": "continue"}]},
+      {"matcher": "compact", "hooks": [{"type": "command", "command": "command -v node >/dev/null 2>&1 && node \"${CLAUDE_PLUGIN_ROOT}/hooks/save-notes.mjs\" || true", "timeout": 15, "onFailure": "continue"}]}
+    ]
+  }
+}

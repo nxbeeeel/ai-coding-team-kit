@@ -1,0 +1,9 @@
+{
+  "name": "ai-coding-team-kit",
+  "description": "An agent team for Claude Code, with a lead, area leads, a reviewer and guardrails.",
+  "owner": { "name": "AI Coding Team Kit contributors" },
+  "plugins": [
+    { "name": "ai-coding-team-kit", "source": "./" },
+    { "name": "ai-coding-studio-pack", "source": "./packs/studio" }
+  ]
+}

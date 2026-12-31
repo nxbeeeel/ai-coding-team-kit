@@ -1,0 +1,8 @@
+{
+  "name": "ai-coding-studio-pack",
+  "version": "0.1.0",
+  "description": "Optional add-on for AI Coding Team Kit: brand, design direction, marketing drafts and AI video plans.",
+  "author": { "name": "AI Coding Team Kit contributors" },
+  "license": "MIT",
+  "keywords": ["claude-code", "branding", "marketing", "design", "video"]
+}

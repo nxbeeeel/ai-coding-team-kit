@@ -1,0 +1,24 @@
+{
+  "//": "Settings for AI Coding Team Kit. Lines starting with // are notes. Changes apply at once. If this file is not valid JSON, the normal settings are used.",
+  "//enabled": "The off switch: false turns every check off.",
+  "enabled": true,
+  "proofCheck": {
+    "//": "Asks the builder or an area lead once for proof when it reports work as done without any.",
+    "enabled": true
+  },
+  "loopBreaker": {
+    "//": "After this many identical tool calls in a row, the next identical one is refused.",
+    "enabled": true,
+    "maxIdenticalCalls": 5
+  },
+  "usageCap": {
+    "//": "Optional and off. Set enabled to true for a token limit per session (input, output and cache writes). For your plan limits, type /usage.",
+    "enabled": false,
+    "maxTokens": 5000000,
+    "warnAtFraction": 0.8
+  },
+  "saveNotes": {
+    "//": "Reminds Claude to save HANDOFF.md when a long chat is shortened.",
+    "enabled": true
+  }
+}
